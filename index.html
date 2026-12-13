@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ClearSkin – Acne Awareness &amp; Skin Health Education</title>
+<meta name="claude:search" content="ClearSkin is a professional acne education website with a left sidebar menu and leaf logo. Visitors learn about acne causes and types, build a routine for their skin type, browse an ingredient library and glossary, play myths vs facts, take a quiz, read FAQs and send feedback. Calm plum, lavender and sage health-guide look.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Science-based acne awareness, skincare guidance and skin health education.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF8F3;--surf:#fff;--tint:#F3ECFA;--ink:#2E2E3A;--mut:#5a586b;--pl:#6D4C9A;--pld:#6D4C9A;--sage:#A8C5A2;--sageb:#DFF5E7;--warn:#FFE4E6;--info:#FFF3C4;--faq:#E3F2FD;--g1:#FFF8F3;--g2:#E8D7F6;--line:#e3dbf0;--onpl:#fff;--good:#2b7a49;--bad:#b0364a;--side:#6D4C9A;--sidet:#efe8fb;--sidea:#ffffff22;--sh:0 1px 2px #3f267012,0 6px 20px #3f26700d;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15101d;--surf:#201a2d;--tint:#2a2240;--ink:#f1ecf8;--mut:#b9aed0;--pl:#b79cea;--pld:#d3c0f6;--sage:#9fbf9a;--sageb:#243026;--warn:#3a2229;--info:#3a3418;--faq:#1f2a3a;--g1:#1d1629;--g2:#2a2240;--line:#3a2f52;--onpl:#1b1228;--good:#7fd09b;--bad:#f08a9b;--side:#0f0a17;--sh:none}}
+:root[data-theme="dark"]{--bg:#15101d;--surf:#201a2d;--tint:#2a2240;--ink:#f1ecf8;--mut:#b9aed0;--pl:#b79cea;--pld:#d3c0f6;--sage:#9fbf9a;--sageb:#243026;--warn:#3a2229;--info:#3a3418;--faq:#1f2a3a;--g1:#1d1629;--g2:#2a2240;--line:#3a2f52;--onpl:#1b1228;--good:#7fd09b;--bad:#f08a9b;--side:#0f0a17;--sh:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;font-weight:600;line-height:1.2;margin:0 0 .5em}
+h2{font-size:clamp(1.6rem,3.3vw,2.1rem);color:var(--ink)}h3{font-size:1.15rem}
+p{margin:0 0 1em;max-width:70ch}a{color:var(--pl)}
+:focus-visible{outline:3px solid var(--pl);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--surf);padding:8px 12px;z-index:99}
+aside{position:fixed;inset:0 auto 0 0;width:276px;background:var(--side);color:var(--sidet);display:flex;flex-direction:column;z-index:30;padding-top:env(safe-area-inset-top,0px)}
+.brand{display:flex;align-items:center;gap:12px;padding:22px 20px 16px;text-decoration:none;color:#fff}
+.brand b{font:700 1.6rem Poppins,sans-serif;display:block;line-height:1}.brand small{font-size:.75rem;opacity:.8;display:block;margin-top:4px;line-height:1.3}
+aside nav{flex:1;overflow-y:auto;padding:4px 12px 12px}
+aside h4{margin:16px 10px 4px;font:700 .78rem Inter;letter-spacing:.06em;opacity:.65;text-transform:uppercase}
+aside nav a{display:block;color:var(--sidet);text-decoration:none;padding:8px 12px;border-radius:10px;font-size:.96rem;font-weight:600;border-left:3px solid transparent}
+aside nav a:hover{background:var(--sidea)}
+aside nav a.on{background:var(--sidea);color:#fff;border-left-color:#A8C5A2}
+.side-foot{padding:14px 16px;border-top:1px solid #ffffff22;display:flex;gap:8px}
+.side-foot button{flex:1;font:600 .85rem inherit;padding:9px;border-radius:10px;border:1px solid #ffffff44;background:transparent;color:#fff;cursor:pointer}
+.top{display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:20;background:var(--side);color:#fff;padding:10px 16px;padding-top:calc(10px + env(safe-area-inset-top,0px))}
+.top button{display:flex;background:none;border:0;color:#fff;border-radius:8px;padding:6px;cursor:pointer}
+.top button:hover{background:#ffffff22}
+.top b{font:700 1.3rem Poppins,sans-serif}
+aside{transform:translateX(-100%);transition:transform .25s;width:min(300px,86vw)}aside.open{transform:none;box-shadow:8px 0 30px #0005}
+.main{margin-left:0}
+section{padding:68px 40px;border-bottom:1px solid var(--line)}
+.wrap{max-width:1000px}
+.alt{background:var(--tint)}
+.hero{padding:72px 40px 64px;background:linear-gradient(135deg,var(--g1),var(--g2))}
+.hero h1{font-size:clamp(2.2rem,5.5vw,3.5rem);color:var(--pld);max-width:13ch}
+.lead{font-size:1.15rem;color:var(--mut)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 34px}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font:700 1rem Inter;text-decoration:none;border:2px solid var(--pl);cursor:pointer}
+.fill{background:var(--pl);color:var(--onpl)}.line{background:transparent;color:var(--pl)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:18px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--sh)}
+.card p{margin:0;font-size:.96rem;color:var(--mut)}
+.tag{display:inline-block;font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--tint);color:var(--pld);margin-bottom:8px}
+.alt .tag{background:var(--surf)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.stats div{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stats b{display:block;color:var(--pld);font:700 1.05rem Poppins,sans-serif}.stats span{font-size:.9rem;color:var(--mut)}
+.note.warn{background:var(--warn);border-left-color:#d98a94}.note.info{background:var(--info);border-left-color:#d6b73c}.note{border-left:5px solid var(--sage);background:var(--sageb);padding:14px 18px;border-radius:0 12px 12px 0;margin-top:22px;max-width:74ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{padding:7px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--surf);color:var(--ink);font:600 .92rem Inter;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--pl);color:var(--onpl);border-color:var(--pl)}
+ol,ul{padding-left:1.2em;margin:.4em 0 0;color:var(--mut)}li{margin-bottom:.3em}
+.myth{width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.myth .a{display:none;margin-top:10px;color:var(--mut);font-size:.95rem}.myth[aria-expanded="true"] .a{display:block}
+.myth .q{font-weight:700}
+.quiz{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:24px;max-width:720px;box-shadow:var(--sh)}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 16px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--pl)}.opt.right{border-color:var(--good);background:var(--sageb)}.opt.wrong{border-color:var(--bad)}
+#fb{min-height:3.4em;color:var(--mut);font-size:.96rem}
+.prog{height:6px;background:var(--line);border-radius:6px;margin-bottom:16px}.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#6D4C9A,#B99BD8);border-radius:6px;transition:width .3s}
+details{background:var(--faq);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0;max-width:780px}
+summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0;color:var(--mut)}
+label{font-weight:600;display:block;margin:12px 0 4px}
+input,select,textarea{width:100%;max-width:420px;padding:11px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--surf);color:var(--ink);font:inherit}
+textarea{max-width:560px;min-height:110px}
+.check label{display:flex;gap:10px;font-weight:400;color:var(--mut);cursor:pointer}.check input{width:20px;height:20px;accent-color:var(--pl)}
+dl{margin:14px 0 0}dt{font-weight:700;color:var(--pld);margin-top:12px}dd{margin:2px 0 0;color:var(--mut);max-width:70ch}
+#out{margin-top:18px}
+footer{padding:36px 40px;background:var(--side);color:#e9e0f7;margin-left:0;font-size:.92rem}footer p{max-width:80ch}
+@media (max-width:900px){
+ aside{transform:translateX(-100%);transition:transform .25s;width:min(300px,86vw)}aside.open{transform:none}
+ .top{display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:20;background:var(--side);color:#fff;padding:10px 16px;padding-top:calc(10px + env(safe-area-inset-top,0px))}
+ .top button{background:none;border:1px solid #ffffff55;color:#fff;border-radius:8px;padding:6px 12px;font:600 .95rem inherit;cursor:pointer}
+ .top b{font:700 1.3rem Poppins,sans-serif}
+ .main,footer{margin-left:0}section,.hero{padding:48px 20px}footer{padding:30px 20px}
+ html{scroll-padding-top:70px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#home">Skip to content</a>
+<div class="top"><button id="menu" aria-expanded="false" aria-controls="side" aria-label="Open sidebar menu"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button><b>Clear<span style="color:#CDB4EA">Skin.</span></b></div>
+
+<aside id="side" aria-label="Site menu">
+<a class="brand" href="#home"><svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#ffffff22"/><path d="M33 9c-9 1-17 7-17 17 0 4 2 7 5 9 0-8 4-14 12-18-5 5-8 10-8 18 8 0 14-6 14-15 0-5-2-9-6-11z" fill="#A8C5A2"/><path d="M14 40c3-5 7-9 13-12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span><b>Clear<span style="color:#CDB4EA">Skin.</span></b><small>Acne awareness &amp; skin health education</small></span></a>
+<nav id="nav"></nav>
+<div class="side-foot"><button id="theme" type="button">Dark / light</button><a class="btn fill" style="padding:8px 14px;font-size:.85rem;background:#A8C5A2;border-color:#A8C5A2;color:#261e33" href="#zone">Take quiz</a></div>
+</aside>
+
+<div class="main"><main>
+<section class="hero" id="home"><div class="wrap">
+<h1>Your skin. Your confidence. Your awareness.</h1>
+<p class="lead">Clear, science-based guidance on acne: what causes it, how to care for your skin, which myths to ignore, and when to ask a professional.</p>
+<div class="btns"><a class="btn fill" href="#understanding">Start learning</a><a class="btn line" href="#routine">Build my routine</a></div>
+<div class="stats">
+<div><b>Very common</b><span>One of the most frequent skin conditions worldwide</span></div>
+<div><b>Not about hygiene</b><span>Acne starts inside the pore</span></div>
+<div><b>Treatable</b><span>Effective options exist for every severity</span></div>
+<div><b>6–8 weeks</b><span>Typical time before a routine shows results</span></div></div>
+</div></section>
+
+<section id="understanding"><div class="wrap"><h2>Understanding acne</h2>
+<p>Acne appears when hair follicles (pores) become blocked by oil and dead skin cells. It affects people of all ages, most often teenagers and young adults, and it is not caused by being unclean.</p>
+<div class="grid">
+<div class="card"><h3>How it develops</h3><p>Glands release oil (sebum). Dead cells mix with it and plug the pore, which can then become inflamed.</p></div>
+<div class="card"><h3>Hormones</h3><p>Puberty, menstrual cycles, pregnancy and some conditions raise oil production.</p></div>
+<div class="card"><h3>Oil and bacteria</h3><p>Extra oil feeds <i>Cutibacterium acnes</i>, a skin bacterium that can trigger inflammation in a blocked pore.</p></div>
+<div class="card"><h3>Other factors</h3><p>Genetics, some medicines, heavy pore-clogging products and friction from helmets or masks.</p></div></div></div></section>
+
+<section class="alt" id="types"><div class="wrap"><h2>Types of acne</h2>
+<div class="chips" id="typeChips" role="group" aria-label="Filter by severity"></div>
+<div class="grid" id="typeGrid"></div></div></section>
+
+<section id="skin"><div class="wrap"><h2>Skin types and conditions</h2><div class="grid" id="skinGrid"></div>
+<div class="note"><b>Acne marks vs acne scars.</b> Marks are flat dark or red spots that usually fade over weeks to months. Scars change skin texture (pits or raised areas) and may need professional treatment. Picking raises the risk of both.</div></div></section>
+
+<section class="alt" id="routine"><div class="wrap"><h2>Build your routine</h2>
+<p>Choose your skin type and how your acne looks. You get a simple starting routine you can copy.</p>
+<label for="rt">Skin type</label><select id="rt"><option value="oily">Oily</option><option value="dry">Dry</option><option value="combo">Combination</option><option value="sens">Sensitive</option></select>
+<label for="rs">Acne level</label><select id="rs"><option value="mild">Mild: a few spots, blackheads or whiteheads</option><option value="mod">Moderate: many inflamed spots</option><option value="sev">Severe: painful lumps, cysts or scarring</option></select>
+<div class="btns"><button class="btn fill" id="rgo" type="button">Show my routine</button></div>
+<div id="out" aria-live="polite"></div></div></section>
+
+<section id="ingredients"><div class="wrap"><h2>Ingredient library</h2>
+<div class="chips" id="ingChips" role="group" aria-label="Filter ingredients"></div>
+<div class="grid" id="ingGrid"></div>
+<div class="note info"><b>Common mistakes:</b> scrubbing hard, washing more than twice a day, picking spots, starting several actives at once, skipping sunscreen, and quitting before 6 to 8 weeks.</div></div></section>
+
+<section class="alt" id="lifestyle"><div class="wrap"><h2>Lifestyle and acne</h2><div class="grid">
+<div class="card"><h3>Food</h3><p>Studies link high-glycemic foods and, for some people, dairy to more breakouts. Evidence is mixed, so watch your own patterns.</p></div>
+<div class="card"><h3>Sleep and stress</h3><p>Stress and poor sleep can raise hormones that increase oil. Regular rest and relaxation help.</p></div>
+<div class="card"><h3>Hydration and habits</h3><p>Drink water, wash pillowcases weekly, clean phone screens and avoid touching your face.</p></div>
+<div class="card"><h3>Exercise</h3><p>Activity helps stress. Shower and change soon after sweating.</p></div></div></div></section>
+
+<section id="myths"><div class="wrap"><h2>Myths vs facts</h2><p>Select a card to see the evidence.</p><div class="grid" id="mythGrid"></div></div></section>
+
+<section class="alt" id="treatment"><div class="wrap"><h2>Treatments and professional help</h2><div class="grid">
+<div class="card"><h3>Over the counter</h3><p>Benzoyl peroxide, salicylic acid and adapalene gels suit mild acne.</p></div>
+<div class="card"><h3>Prescription</h3><p>Stronger topicals, antibiotics, hormonal therapy or isotretinoin, only under medical supervision.</p></div>
+<div class="card"><h3>Procedures</h3><p>Peels, light therapies and scar treatments by trained professionals.</p></div></div>
+<div class="note warn"><b>See a doctor or dermatologist if</b> you have painful nodules or cysts, scarring, no improvement after 6 to 8 weeks, acne that affects your mood, or sudden severe acne as an adult. Never use someone else’s prescription.</div></div></section>
+
+<section id="zone"><div class="wrap"><h2>Awareness zone</h2>
+<div class="quiz" aria-live="polite"><div class="prog"><i id="bar"></i></div><div id="qbox"></div></div>
+<h3 style="margin-top:34px">Daily skincare checklist</h3>
+<div class="card check" style="max-width:520px">
+<label><input type="checkbox"> Gentle cleanser, twice a day at most</label>
+<label><input type="checkbox"> Sunscreen every morning</label>
+<label><input type="checkbox"> Oil-free moisturizer</label>
+<label><input type="checkbox"> No picking or squeezing</label>
+<label><input type="checkbox"> Clean pillowcase this week</label></div></div></section>
+
+<section class="alt" id="faq"><div class="wrap"><h2>Frequently asked questions</h2><div id="faqList"></div></div></section>
+
+<section id="glossary"><div class="wrap"><h2>Acne glossary</h2>
+<label for="gs">Search terms</label><input id="gs" type="search" placeholder="Type a word, e.g. comedone"><dl id="gl"></dl></div></section>
+
+<section class="alt" id="about"><div class="wrap"><h2>About ClearSkin</h2>
+<p><b>Mission:</b> to share accurate, science-based information about acne and promote healthier skin and self-confidence.</p>
+<p><b>Trusted sources:</b> American Academy of Dermatology (aad.org), NHS (nhs.uk), British Association of Dermatologists (bad.org.uk).</p></div></section>
+
+<section id="contact"><div class="wrap"><h2>Contact and feedback</h2>
+<form id="cf"><label for="cn">Your name</label><input id="cn" required>
+<label for="ce">Your email</label><input id="ce" type="email" required>
+<label for="cm">Message</label><textarea id="cm" required></textarea>
+<div class="btns"><button class="btn fill" type="submit">Send message</button></div>
+<p id="cs" aria-live="polite" style="color:var(--mut)"></p></form></div></section>
+</main>
+<footer><p><b>Medical disclaimer.</b> ClearSkin is for education only. It is not medical advice, diagnosis or treatment. Talk to a qualified doctor or dermatologist about your own skin.</p><p>© ClearSkin. Acne awareness &amp; skin health education.</p></footer></div>
+
+<script>
+var EMAIL="hello@example.com"; // replace with your address
+var $=function(i){return document.getElementById(i)};
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
+// sidebar
+var groups=[["Learn",[["home","Home"],["understanding","Understanding acne"],["types","Types of acne"],["skin","Skin types"],["lifestyle","Lifestyle"]]],["Care",[["routine","Build my routine"],["ingredients","Ingredient library"],["treatment","Treatments & help"]]],["Practice",[["myths","Myths vs facts"],["zone","Quiz & checklist"],["faq","FAQs"],["glossary","Glossary"]]],["Project",[["about","About"],["contact","Contact"]]]];
+var nav=$("nav");groups.forEach(function(g){nav.appendChild(el("h4",0,g[0]));g[1].forEach(function(l){var a=el("a",0,l[1]);a.href="#"+l[0];a.dataset.id=l[0];nav.appendChild(a)})});
+var side=$("side");document.addEventListener("click",function(e){if(side.classList.contains("open")&&!side.contains(e.target)&&!$("menu").contains(e.target)){side.classList.remove("open");$("menu").setAttribute("aria-expanded","false")}});document.addEventListener("keydown",function(e){if(e.key==="Escape"){side.classList.remove("open");$("menu").setAttribute("aria-expanded","false")}});$("menu").onclick=function(){var o=side.classList.toggle("open");this.setAttribute("aria-expanded",o)};
+nav.addEventListener("click",function(e){if(e.target.tagName==="A"){side.classList.remove("open");$("menu").setAttribute("aria-expanded","false")}});
+var links=nav.querySelectorAll("a");
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle("on",a.dataset.id===e.target.id)})}})},{rootMargin:"-30% 0px -60% 0px"});
+document.querySelectorAll("main section").forEach(function(s){io.observe(s)});
+$("theme").onclick=function(){var r=document.documentElement,d=r.dataset.theme==="dark"||(!r.dataset.theme&&matchMedia("(prefers-color-scheme:dark)").matches);r.dataset.theme=d?"light":"dark"};
+// chips helper
+function chips(box,items,cb){items.forEach(function(t,i){var b=el("button","chip",t);b.type="button";b.setAttribute("aria-pressed",i===0);b.onclick=function(){box.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");cb(t)};box.appendChild(b)});cb(items[0])}
+// types
+var types=[["Whiteheads","Non-inflamed","Small flesh-colored bumps where the pore is plugged and closed."],["Blackheads","Non-inflamed","Open pores with a dark surface. The color comes from air reacting with the plug, not dirt."],["Papules","Inflamed","Small, tender red bumps with no visible pus."],["Pustules","Inflamed","Red bumps with a white or yellow pus-filled center."],["Nodules","Severe","Large, hard, painful lumps deep under the skin."],["Cystic acne","Severe","Deep, pus-filled, painful lesions that can scar. Needs medical care."]];
+chips($("typeChips"),["All","Non-inflamed","Inflamed","Severe"],function(f){var g=$("typeGrid");g.innerHTML="";types.forEach(function(t){if(f==="All"||t[1]===f)g.appendChild(el("div","card",'<span class="tag">'+t[1]+'</span><h3>'+t[0]+'</h3><p>'+t[2]+'</p>'))})});
+[["Oily","Shiny with larger pores and more breakouts. Choose lightweight, non-comedogenic products."],["Dry","Tight or flaky. Acne treatments can dry it more, so moisturize well."],["Combination","Oily T-zone, normal or dry cheeks."],["Sensitive","Stings or reddens easily. Add one new product at a time."]].forEach(function(s){$("skinGrid").appendChild(el("div","card","<h3>"+s[0]+"</h3><p>"+s[1]+"</p>"))});
+// routine
+var base={oily:["Gel or foaming gentle cleanser","Niacinamide serum (optional)","Light oil-free gel moisturizer","Broad-spectrum SPF 30+, oil-free"],dry:["Creamy, fragrance-free cleanser","Hydrating serum (optional)","Richer non-comedogenic moisturizer","Broad-spectrum SPF 30+"],combo:["Gentle gel cleanser","Treatment on oily areas only","Light moisturizer, a little more on dry areas","Broad-spectrum SPF 30+"],sens:["Fragrance-free mild cleanser","Skip extra actives at first","Barrier-support moisturizer with ceramides","Mineral SPF 30+"]};
+var act={mild:"Treatment (night): adapalene gel or 2.5% benzoyl peroxide. Start 2 to 3 nights a week and build up.",mod:"Treatment (night): adapalene plus benzoyl peroxide, as directed. Consider seeing a doctor if no change in 6 to 8 weeks.",sev:"Please see a dermatologist before starting treatments. Severe acne can scar and needs prescription care."};
+$("rgo").onclick=function(){var t=$("rt").value,s=$("rs").value,b=base[t],o=$("out");
+var html='<div class="grid"><div class="card"><h3>Morning</h3><ol><li>'+b[0]+'</li><li>'+b[2]+'</li><li>'+b[3]+'</li></ol></div><div class="card"><h3>Night</h3><ol><li>Remove sunscreen, then '+b[0].toLowerCase()+'</li><li>'+act[s]+'</li><li>'+b[2]+'</li></ol></div></div><div class="note info">Patch-test new products and give a routine 6 to 8 weeks. Mild dryness early on is common, but stop and seek advice if you have burning, swelling or severe irritation.</div><div class="btns"><button class="btn line" id="cp" type="button">Copy routine</button></div>';
+o.innerHTML=html;$("cp").onclick=function(){var txt="ClearSkin routine\nMorning: "+[b[0],b[2],b[3]].join("; ")+"\nNight: "+[b[0],act[s],b[2]].join("; ");
+try{navigator.clipboard.writeText(txt).then(function(){$("cp").textContent="Copied"},function(){$("cp").textContent="Copy not allowed here"})}catch(e){$("cp").textContent="Copy not available"}}};
+// ingredients
+var ings=[["Salicylic acid","Pore-clearing","Dissolves oil and dead cells inside pores. Good for blackheads and whiteheads. Can dry skin."],["Benzoyl peroxide","Antibacterial","Reduces acne bacteria and inflammation. Can bleach fabric and irritate."],["Adapalene","Retinoid","Prevents clogged pores and speeds cell turnover. Start slowly and use sunscreen."],["Azelaic acid","Soothing","Calms redness, helps dark marks. Often gentler on sensitive skin."],["Niacinamide","Soothing","May reduce oil and redness and support the skin barrier."],["Ceramides","Barrier","Moisturizer ingredient that helps repair the skin barrier."],["Zinc oxide sunscreen","Protection","Mineral filter that protects skin and helps prevent dark marks."]];
+var cats=["All"];ings.forEach(function(i){if(cats.indexOf(i[1])<0)cats.push(i[1])});
+chips($("ingChips"),cats,function(f){var g=$("ingGrid");g.innerHTML="";ings.forEach(function(i){if(f==="All"||i[1]===f)g.appendChild(el("div","card",'<span class="tag">'+i[1]+'</span><h3>'+i[0]+'</h3><p>'+i[2]+'</p>'))})});
+// myths
+[["Acne is caused by dirty skin.","Myth","Acne starts inside the pore. Over-washing and scrubbing can make it worse."],["Chocolate and greasy food directly cause acne.","Partly myth","Evidence for greasy food is weak. High-glycemic diets may affect some people."],["Popping pimples helps them heal.","Myth","It pushes inflammation deeper and raises the risk of scars and dark marks."],["Sunbathing clears acne.","Myth","Sun can darken marks and some acne medicines increase sun sensitivity."],["Oily skin doesn’t need moisturizer.","Myth","Skipping it can cause irritation. Use an oil-free, non-comedogenic one."],["Acne treatments take weeks to work.","Fact","Most need 6 to 8 weeks, so consistency matters."]].forEach(function(m){var b=el("button","card myth",'<div class="q"></div><div class="a"><b></b> <span></span></div>');b.setAttribute("aria-expanded","false");b.querySelector(".q").textContent=m[0];var v=b.querySelector("b");v.textContent=m[1]+".";v.style.color=m[1]==="Fact"?"var(--good)":"var(--bad)";b.querySelector("span").textContent=m[2];b.onclick=function(){b.setAttribute("aria-expanded",b.getAttribute("aria-expanded")!=="true")};$("mythGrid").appendChild(b)});
+// quiz
+var qs=[["Acne starts when pores become blocked by…",["Dirt from the air","Oil and dead skin cells","Too little water"],1,"Oil and dead skin cells plug the pore."],["How long can a new treatment take to show results?",["2 to 3 days","1 week","6 to 8 weeks"],2,"Skin renews slowly, so give a routine time."],["Best thing to do with a pimple?",["Leave it and stay gentle","Squeeze it","Scrub it hard"],0,"Picking raises the risk of scars."],["What should you use daily, even with acne?",["Sunscreen","Toothpaste on spots","Harsh scrubs"],0,"Sunscreen protects skin and stops marks darkening."],["When should you see a dermatologist?",["Never, acne clears alone","For painful cysts, scarring or no improvement","Only after age 30"],1,"Early care can prevent lasting scars."]];
+var qi=0,sc=0,qb=$("qbox");
+function showQ(){$("bar").style.width=(qi/qs.length*100)+"%";
+if(qi>=qs.length){qb.innerHTML='<h3></h3><p></p><button class="btn fill" id="again" type="button">Try again</button>';qb.querySelector("h3").textContent="You scored "+sc+" out of "+qs.length;qb.querySelector("p").textContent=sc>=4?"Great awareness!":sc>=2?"Good start. Review the sections above.":"Keep learning. Start with Understanding acne.";$("again").onclick=function(){qi=0;sc=0;showQ()};return}
+var q=qs[qi];qb.innerHTML='<p style="color:var(--mut);margin-bottom:6px">Question '+(qi+1)+' of '+qs.length+'</p><h3></h3><div id="opts"></div><p id="fb"></p><button class="btn fill" id="nx" type="button" hidden>Next</button>';qb.querySelector("h3").textContent=q[0];
+q[1].forEach(function(t,k){var b=el("button","opt");b.type="button";b.textContent=t;b.onclick=function(){var all=$("opts").children;for(var j=0;j<all.length;j++)all[j].disabled=true;all[q[2]].classList.add("right");if(k!==q[2])b.classList.add("wrong");else sc++;$("fb").textContent=(k===q[2]?"Correct. ":"Not quite. ")+q[3];var n=$("nx");n.hidden=false;n.textContent=qi===qs.length-1?"See score":"Next";n.focus();n.onclick=function(){qi++;showQ()}};$("opts").appendChild(b)})}
+showQ();
+// faq
+[["Can I get rid of acne overnight?","No. Spot treatments may reduce a single spot, but acne control takes weeks of steady care."],["Does makeup make acne worse?","Choose products labeled non-comedogenic or oil-free and remove makeup every night."],["Is adult acne normal?","Yes. Hormones, stress and some products can cause it. A doctor can help if it persists."],["Should I wash my face more when I break out?","No. Twice a day with a gentle cleanser is enough. More washing can irritate skin."],["Will acne leave scars?","Not always. Treating early and not picking lowers the risk. Ask a dermatologist about existing scars."]].forEach(function(f){var d=el("details",0,"<summary></summary><p></p>");d.querySelector("summary").textContent=f[0];d.querySelector("p").textContent=f[1];$("faqList").appendChild(d)});
+// glossary
+var gl=[["Comedone","A clogged pore. Open ones are blackheads, closed ones are whiteheads."],["Sebum","The natural oil produced by skin glands."],["Non-comedogenic","Formulated not to block pores."],["Retinoid","A vitamin A–derived medicine that unclogs pores and renews skin."],["Post-inflammatory hyperpigmentation","Dark marks left after a spot heals."],["Isotretinoin","A strong prescription medicine for severe acne, used only under medical supervision."],["Dermatologist","A doctor who specializes in skin, hair and nails."],["Skin barrier","The outer layer that holds moisture in and irritants out."]];
+function drawG(q){var d=$("gl");d.innerHTML="";var n=0;gl.forEach(function(g){if((g[0]+g[1]).toLowerCase().indexOf(q)>-1){n++;d.appendChild(el("dt",0,g[0]));d.appendChild(el("dd",0,g[1]))}});if(!n)d.appendChild(el("dd",0,"No matching term. Try another word."))}
+drawG("");$("gs").oninput=function(){drawG(this.value.trim().toLowerCase())};
+// contact (opens the visitor's email app)
+$("cf").onsubmit=function(e){e.preventDefault();var s=encodeURIComponent("ClearSkin feedback from "+$("cn").value),b=encodeURIComponent($("cm").value+"\n\nFrom: "+$("cn").value+" ("+$("ce").value+")");
+$("cs").textContent="Opening your email app. If nothing opens, write to "+EMAIL+".";location.href="mailto:"+EMAIL+"?subject="+s+"&body="+b};
+</script>
+</body>
+</html>
